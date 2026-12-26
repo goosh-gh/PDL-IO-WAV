@@ -719,7 +719,7 @@ L<https://pdl.perl.org/advent/blog/2024/12/13/music/> (writing audio from PDL).
 
 =head1 AUTHOR
 
-Shugo Suwazono E<lt>zvb10512@nifty.ne.jpE<gt>
+goosh_cpan E<lt>goosh@cpan.orgE<gt>
 
 =head1 LICENSE
 

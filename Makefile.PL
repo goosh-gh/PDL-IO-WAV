@@ -11,7 +11,7 @@ use PDL::Core::Dev;
 
 WriteMakefile(
     NAME             => 'PDL::IO::WAV',
-    AUTHOR           => 'Shugo Suwazono  <zvb10512@nifty.ne.jp>',
+    AUTHOR           => 'goosh_cpan <goosh@cpan.org>',
     VERSION_FROM     => 'lib/PDL/IO/WAV.pm',
     ABSTRACT_FROM    => 'lib/PDL/IO/WAV.pm',
     LICENSE          => 'perl_5',
@@ -37,6 +37,11 @@ WriteMakefile(
             runtime => {
                 recommends => { 'File::Map' => '0' },   # rwav(mmap => 1)
             },
+        },
+        resources => {
+            repository => { type => 'git', url => 'https://github.com/goosh-gh/PDL-IO-WAV.git',
+                            web => 'https://github.com/goosh-gh/PDL-IO-WAV' },
+            bugtracker => { web => 'https://github.com/goosh-gh/PDL-IO-WAV/issues' },
         },
     },
     test  => { TESTS => 't/*.t' },

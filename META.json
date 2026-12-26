@@ -1,7 +1,7 @@
 {
    "abstract" : "read and write WAV files as PDL ndarrays",
    "author" : [
-      "Shugo Suwazono  <zvb10512@nifty.ne.jp>"
+      "goosh_cpan <goosh@cpan.org>"
    ],
    "dynamic_config" : 1,
    "generated_by" : "ExtUtils::MakeMaker version 7.70, CPAN::Meta::Converter version 2.150010",
@@ -52,6 +52,16 @@
       }
    },
    "release_status" : "stable",
+   "resources" : {
+      "bugtracker" : {
+         "web" : "https://github.com/goosh-gh/PDL-IO-WAV/issues"
+      },
+      "repository" : {
+         "type" : "git",
+         "url" : "https://github.com/goosh-gh/PDL-IO-WAV.git",
+         "web" : "https://github.com/goosh-gh/PDL-IO-WAV"
+      }
+   },
    "version" : "0.02",
    "x_serialization_backend" : "JSON::PP version 4.16"
 }
