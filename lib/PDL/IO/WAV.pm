@@ -5,7 +5,7 @@ use warnings;
 use Carp qw(croak);
 use PDL::LiteF;
 
-our $VERSION = '0.01';
+our $VERSION = '0.02';
 
 use Exporter 'import';
 our @EXPORT      = qw(rwav wwav);
@@ -559,10 +559,14 @@ Use C<< ->xchg(0,1) >> for C<(frames, channels)>.
 
 =head2 rwav
 
+=for ref
+
+Read a WAV file, whole or a range of frames, into an ndarray.
+
   my ($x, $hdr) = rwav($file, %options);
   my $x         = rwav($file, %options);
 
-Reads C<$file>; in scalar context only the ndarray is returned.
+In scalar context only the ndarray is returned.
 
 =over 4
 
@@ -616,9 +620,13 @@ The header hash contains
 
 =head2 wwav
 
+=for ref
+
+Write an ndarray as a WAV file, PCM or float.
+
   my $info = wwav($file, $ndarray, rate => 48000, %options);
 
-Writes C<$ndarray> of dims C<(channels, frames)> (or C<(frames)> for mono).
+C<$ndarray> has dims C<(channels, frames)> (or C<(frames)> for mono).
 C<rate> is required.  Returns a hash with C<file>, C<rate>, C<channels>,
 C<bits>, C<format>, C<frames>, C<extensible> and C<bytes> (file size).
 
@@ -663,9 +671,13 @@ read, not written).
 
 =head2 wav_header
 
+=for ref
+
+Read the header of a WAV file, without reading any samples.
+
   my $hdr = wav_header($file);
 
-The same header hash as C<rwav> returns, without reading any samples.
+Returns the same header hash as L</rwav>, without C<read_start>, C<read_frames> and C<mmap>.
 
 =head1 FORMATS
 

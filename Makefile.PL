@@ -1,6 +1,13 @@
 use strict;
 use warnings;
 use ExtUtils::MakeMaker;
+use PDL::Core::Dev;
+
+# register the functions for help and apropos of the PDL shell (PDL 2.105 or later)
+{
+    package MY;
+    sub postamble { PDL::Core::Dev->can('pdldoc_add') ? PDL::Core::Dev::pdldoc_add() : '' }
+}
 
 WriteMakefile(
     NAME             => 'PDL::IO::WAV',
@@ -9,6 +16,10 @@ WriteMakefile(
     ABSTRACT_FROM    => 'lib/PDL/IO/WAV.pm',
     LICENSE          => 'perl_5',
     MIN_PERL_VERSION => '5.016',
+    CONFIGURE_REQUIRES => {
+        'ExtUtils::MakeMaker' => '0',
+        'PDL'                 => '2.085',
+    },
     PREREQ_PM => {
         'PDL'      => '2.085',
         'Carp'     => '0',

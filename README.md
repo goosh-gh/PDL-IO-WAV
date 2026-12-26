@@ -44,7 +44,7 @@ Checked by the tests in `t/` and `xt/`:
 ### Tests
 
 ```
-perl Makefile.PL && make && make test      # 737 tests, about 1 second
+perl Makefile.PL && make && make test      # 739 tests, about 1 second
 prove -l xt/                               # needs sox, ffmpeg, python3 (each is skipped if missing)
 ```
 
